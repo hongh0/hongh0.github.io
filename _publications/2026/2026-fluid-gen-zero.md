@@ -2,9 +2,9 @@
 title:          "Fluid-Gen-Zero: Grounding Pretrained Video Generators in Physics without Training"
 date:           2026-10-01 00:01:00 +0800
 selected:       true
-pub:            "ArXiv"
-pub_date:       "2026"
-pub_ab:         "ArXiv 2026"
+pub:            "International Conference on 3D Vision (3DV)"
+pub_date:       "2027"
+pub_ab:         "3DV 2027"
 
 abstract: >-
   Training-free framework that grounds pretrained video generators in fluid physics via simulation-guided planning and latent guidance.
